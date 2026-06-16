@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545430397182",
+    "project_id": "dibasapp",
+    "storage_bucket": "dibasapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545430397182:android:aa9dcd030f0f436a3045af",
+        "android_client_info": {
+          "package_name": "com.example.calzadoqr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB15U3-bhg9AnLud0O8UrRo_LGwEmiPg7o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
